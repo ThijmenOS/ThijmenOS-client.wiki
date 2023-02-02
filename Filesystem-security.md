@@ -26,6 +26,13 @@ Where the file or directory path come first, followed by the userId and the acce
 Whenever a new file or directory is created, the path allong with the other information is placed in this file. and then when it is deleted again the entry will be delete too.
 
 ## Validation process
-The first step in the whole validation process comes on system boot. On boot the access file is read and parsed into meaningfull datatypes. This is then passed on to the client where it is saved in memory.
+The first step in the whole validation process comes on system boot. On boot the access file is read and parsed into meaningfull datatypes. This is then passed on to the client where it is saved in [memory](https://github.com/ThijmenOS/ThijmenOS-client/wiki/Memory) where it sits until it is needed.
+
+Then whenever a command is executed where some type of file manipulation has to be done, the kernel will validate the permissions. It does this as follows.
+1. First it gets user information in order to get the userId.
+2. Then it loads the access data from memory
+3. It checks if the path or part of the path that is being tried to access exists in the access data. If is does not, it returns true and the user is allowed to access the file
+4. If is is in the access data the user and group are checked against the userId. If the user is not the owner or not in any group this file is from, the user has no access.
+5. After it checks the user, it will check the permissions. if there are for example only read permissions and the users wants to write to the file, access is denied.
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/76557818/216450848-46d7e583-7bde-4b0a-9393-9a07d7ea3749.png">
