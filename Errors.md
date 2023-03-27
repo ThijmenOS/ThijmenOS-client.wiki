@@ -1,0 +1,17 @@
+when something goes wrong in the os and something unexpected happens and error is thrown to the users. This error message always consists an error code which can be used to find the couse of the error
+
+| Error code| reference |
+|---|---|
+| #1 | [settings could not load](#Error-1) |
+| #2 | [desktop could not load](#Error-1) |
+
+## Error-1
+settings could not load
+
+## Error-2
+_Desktop could not be loaded from the drive_
+
+This error occurs when the desktop files can't be found or read. common problems are:
+1. Check if the directory exists in the application files under `C/Users/<username>/Desktop`
+2. Check if ThijmenOS has read rights to the directory
+3. Check if ThijmenOS client can make connections to the server
