@@ -25,3 +25,5 @@ A practical implementation for this can be that an entry is made in memory with 
 
 ### 2. Messaging
 With messaging one process sends messages to another process via the kernel. A direct message link is asteblished and the sender process can send messages to the message que. the listener then subscribes to messages from a certain host and listens to the incoming messages from that host.
+![image](https://user-images.githubusercontent.com/76557818/228183466-5ac095a7-b02a-4e7c-8883-765b1fa3b8cc.png)
+
