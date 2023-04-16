@@ -4,7 +4,7 @@ when something goes wrong in the os and something unexpected happens and error i
 |---|---|
 | #1 | [settings could not load](#Error-1) |
 | #2 | [desktop could not load](#Error-1) |
-| #3 | [memory key is already allocated](#Error-3) |
+| #3 | [parameter error](#Error-3) |
 
 ## Error-1
 settings could not load
@@ -18,4 +18,4 @@ This error occurs when the desktop files can't be found or read. common problems
 3. Check if ThijmenOS client can make connections to the server
 
 ## Error-3
-Memory is already allocated in memory
+system call is called with incorrect parameters
