@@ -5,6 +5,7 @@ when something goes wrong in the os and something unexpected happens and error i
 | #1 | [settings could not load](#Error-1) |
 | #2 | [desktop could not load](#Error-1) |
 | #3 | [parameter error](#Error-3) |
+| #4 | [unknown error](#Error-4) |
 
 ## Error-1
 settings could not load
@@ -19,3 +20,6 @@ This error occurs when the desktop files can't be found or read. common problems
 
 ## Error-3
 system call is called with incorrect parameters
+
+## Error-4
+An unknown error has occured
