@@ -6,6 +6,7 @@ when something goes wrong in the os and something unexpected happens and error i
 | #2 | [desktop could not load](#Error-1) |
 | #3 | [parameter error](#Error-3) |
 | #4 | [unknown error](#Error-4) |
+| #5 | [No resource access](#Error-5) |
 
 ## Error-1
 settings could not load
