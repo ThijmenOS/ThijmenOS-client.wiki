@@ -7,6 +7,7 @@ when something goes wrong in the os and something unexpected happens and error i
 | #3 | [parameter error](#Error-3) |
 | #4 | [unknown error](#Error-4) |
 | #5 | [No resource access](#Error-5) |
+| #6 | [Process crashed](#Error-6) |
 
 ## Error-1
 settings could not load
