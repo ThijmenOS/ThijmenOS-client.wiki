@@ -65,5 +65,20 @@ There is space for n messages. If n not exeeded, the process can continue, if n 
 3. Unbounded capacity
 There is space for unlimited messages (until hardware restrictions)
 
+## ThijmenOS Implementation
+when a process is being executed, a process class is made where all properties and resources are stored of that process and the class is initialised with the `New` state. This class contains
+```
+class process {
+    int pid
+    window applicationWindow
+    array<file> openFiles
+    state processState
+    int parrentPid
+    array<int> childPids
+}
+```
+when a process is ready for execution, the code is loaded into a web worker, this directly acts as a thread in an conventional OS. So an application can use multiple web workers to balance the load. 
+
+Then process can communicate among each other using the IPC methods
 
 
