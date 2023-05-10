@@ -2,7 +2,7 @@
 Created a first version of the message bus. and it works quite well.
 
 1. Create task manager to track processes and its workings ✔
-2. Investigate why file explorer does not always load correctly
+2. Investigate why file explorer does not always load correctly ✔
 3. Improve message bus implementation
 4. Add exit code to waitpid method ✔
 5. Import overall exit codes and messages
