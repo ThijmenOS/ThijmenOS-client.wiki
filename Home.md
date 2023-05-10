@@ -1,3 +1,12 @@
+# TODO - 10-05-2023
+Created a first version of the message bus. and it works quite well
+
+[] Create task manager to track processes and its workings
+[] Investigate why file explorer does not always load correctly
+[] Improve message bus implementation
+[] Add exit code to waitpid method
+[] Import overall exit codes and messages
+
 # TODO - 08-05-2023
 I re-implemented the processes and the ThijmenOS low level api. I struggles with the feedback to parent processes that the child process has exited. I have resolved this by creating a kernel method that indicates if a specific process with pid has exited. I am still working on the FileSelect dialog. I now have when you open the Debug application the FileSelect dialog get openend, als when it gets closed also the Debug app get terminated.
 Now I need to make a message bus so that the file dialog can send the selected file over to the debug app.
