@@ -1,3 +1,10 @@
+# TODO - 14-05-2023
+Implemented the new version of the msg queue,
+1. Implement a msg queue kill and an msg queue session close
+2. Create process blocking mecanism
+3. Block processes on messaging when buffer is exeeded or
+
+
 # TODO - 10-05-2023
 Created a first version of the message bus. and it works quite well.
 
