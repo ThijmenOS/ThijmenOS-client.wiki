@@ -1,5 +1,13 @@
 when something goes wrong in the os and something unexpected happens and error is thrown to the users. This error message always consists an error code which can be used to find the couse of the error
 
+1: settings could not load
+2: desktop could not load
+3: parameter error
+4: unknown error
+5: no resource access
+6: process crashed
+7: process not found
+
 | Error code| reference |
 |---|---|
 | #1 | [settings could not load](#Error-1) |
