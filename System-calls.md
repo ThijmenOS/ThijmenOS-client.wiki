@@ -35,6 +35,41 @@ errors:
    "NO_WRITE_ACCESS_TO_MEMORY_ALLOCATION": The memory allocation either is not yours or the memory allocation is in read only mode
    "PARAMETER_ERROR": One or more parameters are not present in the request
 
+### fopen
+
+summary: get the file handle of a file.
+
+parameters:
+   path: string - the path of the file you want to have the file handle for
+   mode: fileAccessMode - the mode you want to have the file descriptor
+
+types:
+   fileAccessMode:
+      READ: read-only mode
+      WRITE: write-mode - read and write a file
+      EXECUTE: execution mode
+
+return: if the system call executed properly and did not raise any errors, the method returns the file descriptor
+
+errors:
+   NO_RESOURCE_ACCESS: the user or process does not have access to the file
+
+```
+const fd = await fopen("path/to/file", WRITE);
+const content = await fread(fd);
+```
+
+### fread
+
+summary:
+   read the contents of a file given a file handle.
+
+parametes:
+   fileHandle: fileHandle - see fopen to learn how to obtain a file handle.
+
+errors:
+   COULD_NOT_READ_FILE: the contents of the file could not be read due to or: the file being locked by another process, or the file descriptor does not exist o
+
 
 ### user
 summary:
