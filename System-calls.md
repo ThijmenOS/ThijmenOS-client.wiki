@@ -36,3 +36,22 @@ example:
 ```
 const userInfo = await user();
 ```
+
+### ls
+summary: 
+   This methods lists the files in a given directory
+
+params:
+   path: string
+
+errors:
+   NO_RESOURCE_ACCESS: the user or process does not have access to the target path
+
+return:
+   Array<Directory>
+
+types:
+   Directory: {
+      filePath: string;
+      isDir: boolean;
+   }   
