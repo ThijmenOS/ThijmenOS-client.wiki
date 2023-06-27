@@ -1,6 +1,6 @@
 # Syscalls
 
-1. memAlloc
+### 1. memAlloc
 
 summary: Allocate a block of memory in the system.
 
@@ -17,4 +17,22 @@ example:
 ```
 //register a read / write memory block
 memAlloc("my-mem-key", [0, 1]);
+```
+
+### user
+summary:
+   this method is used to get the information of the currently signed in user. it returns an error if none users are signed in.
+
+errors:
+   NO_USER_SIGNED_IN: No user is signed in
+
+fields:
+      id: string,
+      username: string,
+      email: string,
+      homeDir: string,
+
+example:
+```
+const userInfo = await user();
 ```
