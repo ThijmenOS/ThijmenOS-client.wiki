@@ -1,5 +1,17 @@
 # Syscalls
 
+### startup
+
+summary: You can provide startup arguments when you application starts. this can affect the application window and other things
+
+params: object
+   winX: number - width of the program window
+   winY: number - height of the program window
+
+   future:
+   background: boolean
+   
+
 ### 1. memAlloc
 
 summary: Allocate a block of memory in the system.
